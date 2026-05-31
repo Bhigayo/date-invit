@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mission Accomplished</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+    <div
+        class="success-container"
+        id="captureCard">
+
+        <div class="progress-bar">
+
+            <div class="step completed">✓</div>
+
+            <div class="line"></div>
+
+            <div class="step completed">✓</div>
+
+            <div class="line"></div>
+
+            <div class="step completed">✓</div>
+
+            <div class="line"></div>
+
+            <div class="step completed">✓</div>
+
+        </div>
+
+        <img
+            class="meme-img"
+            src="../assets/shrek.jpg"
+            alt="Shrek">
+
+        <h1 id="successTitle">
+            Glad you didn't say no 😌
+        </h1>
+
+        <div class="summary">
+
+            <p>
+                📅 <span id="date"></span>
+            </p>
+
+            <p>
+                ⏰ <span id="time"></span>
+            </p>
+
+            <p>
+                🍽️ <span id="food"></span>
+            </p>
+
+        </div>
+
+        <div class="ps-message">
+
+            P.S.<br>
+            Normal people send texts.<br>
+            I opened VS Code.
+
+        </div>
+
+        <button
+            class="continue-btn"
+            onclick="saveCard()">
+
+            📸 Save Our Date
+
+        </button>
+
+    </div>
+
+    <div class="hearts">
+
+        <span>💖</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💞</span>
+        <span>💓</span>
+
+    </div>
+
+    <script src="success.js"></script>
+
+</body>
+
+</html>
